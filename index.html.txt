@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dhengakend Tarun Sangha</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Dhengakend Tarun Sangha</h1>
+<p>Unity | Youth | Development</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="members.html">Members</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Welcome to Our Club</h2>
+<p>We work for youth development, culture, sports and social service.</p>
+</section>
+
+<section class="about">
+<h2>About Us</h2>
+<p>Dhengakend Tarun Sangha is a youth club dedicated to social work, sports, and cultural activities in our village.</p>
+</section>
+
+<footer>
+<p>© 2026 Dhengakend Tarun Sangha</p>
+</footer>
+
+</body>
+</html>
